@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GoldScalp Pro V42</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Au</div>
+    <div>
+      <h1>GoldScalp Pro <span>V42</span></h1>
+      <p>XAU_USDT · MEXC Futures · Signals only</p>
+    </div>
+    <label class="switch" title="Enable / disable the engine">
+      <input type="checkbox" id="enabled">
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <section>
+    <h2>Telegram alerts</h2>
+    <label class="field">
+      <span>Bot token</span>
+      <input type="password" id="telegramBotToken" placeholder="123456789:AA..." autocomplete="off">
+    </label>
+    <label class="field">
+      <span>Chat ID</span>
+      <input type="text" id="telegramChatId" placeholder="-1001234567890 or 123456789" autocomplete="off">
+    </label>
+    <div class="row">
+      <label class="check"><input type="checkbox" id="telegramEnabled"> Send signals to Telegram</label>
+      <button id="syncTelegram" type="button">🔄 Sync Chat ID</button>
+      <button id="testTelegram" type="button">Send test</button>
+    </div>
+    <p class="hint">Create a bot with @BotFather, add it to your chat/channel, then paste the token and chat ID. Stored locally in your browser only.</p>
+  </section>
+
+  <section>
+    <h2>Signal quality</h2>
+    <label class="field">
+      <span>Minimum score: <b id="minScoreValue">65</b></span>
+      <input type="range" id="minScore" min="50" max="90" step="1" value="65">
+    </label>
+    <div class="grid">
+      <label class="field">
+        <span>Entry TTL (seconds)</span>
+        <input type="number" id="ttlSeconds" min="60" max="600" step="10" value="150">
+      </label>
+      <label class="field">
+        <span>Risk : Reward</span>
+        <input type="number" id="riskReward" min="1" max="4" step="0.25" value="2">
+      </label>
+      <label class="field">
+        <span>Max signals / hour</span>
+        <input type="number" id="maxSignalsPerHour" min="1" max="30" step="1" value="6">
+      </label>
+      <label class="field">
+        <span>Symbol</span>
+        <input type="text" id="symbol" value="XAU_USDT">
+      </label>
+    </div>
+  </section>
+
+  <section>
+    <h2>Strategies</h2>
+    <label class="check"><input type="checkbox" id="stGoldPrime"> <b>Gold Prime</b> — Sweep + RSI divergence + EMA200 + CVD gate</label>
+    <label class="check"><input type="checkbox" id="stSessionORB"> <b>Session ORB</b> — London / New York opening range breakout</label>
+    <label class="check"><input type="checkbox" id="stTrendPullback"> <b>Trend Pullback</b> — EMA21 / VWAP pullback in 5m trend</label>
+    <label class="check"><input type="checkbox" id="stAsianSweep"> <b>Asian Sweep</b> — Overnight range raid reversal in London/NY killzone</label>
+    <label class="check"><input type="checkbox" id="stMeanReversion"> <b>Mean Reversion</b> — RSI extremes at Volume Profile edges</label>
+    <label class="check"><input type="checkbox" id="stSMC"> <b>SMC Supply & Demand</b> — 5m order-block zones (BOS impulse) + liquidity grab, 1m tap entry</label>
+    <label class="check"><input type="checkbox" id="soundEnabled"> Sound alert on new signal (on the MEXC tab)</label>
+  </section>
+
+  <footer>
+    <button id="save" type="button" class="primary">Save settings</button>
+    <span id="status"></span>
+  </footer>
+
+  <p class="risk">Risk note: no strategy is guaranteed. This tool analyses and alerts only — it never places orders. Always test on demo / small size first.</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "GoldScalp Pro",
+  "description": "تطبيق تحليل الذهب XAU_USDT (MEXC Futures) مع خادم محلي لحفظ البيانات ومتصفح شارت مدمج وتنبيهات تيليجرام",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

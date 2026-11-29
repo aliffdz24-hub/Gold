@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">GoldScalp Pro</string>
+    <string name="channel_server_name">خادم التحليل المحلي</string>
+    <string name="channel_server_desc">إشعار تشغيل الخادم المحلي ومراقبة سوق الذهب XAU_USDT</string>
+    <string name="channel_signals_name">تنبيهات الصفقات</string>
+    <string name="channel_signals_desc">إشعارات فورية عند صدور إشارة تداول معتمدة</string>
+    <string name="widget_gold_price_label">سعر الذهب XAU/USDT</string>
+    <string name="widget_gold_price_description">عرض سعر XAU/USDT المباشر ونشاط السوق من قاعدة Room مع تحديث فوري</string>
+    <string name="widget_expanded_gold_label">الذهب + رسم بياني وتوقع AI</string>
+    <string name="widget_expanded_gold_description">ودجت موسع يعرض سعر XAU/USDT ورسم بياني مصغر من Room مع توقع اتجاه Gemini</string>
+</resources>

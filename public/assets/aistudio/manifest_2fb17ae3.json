@@ -1,0 +1,55 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "GoldScalp Pro Settings"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "all_frames": false,
+      "js": [
+        "flow.js",
+        "analysis.js",
+        "score.js",
+        "scalp.js",
+        "analyst.js",
+        "telegram.js",
+        "signals.js",
+        "content.js"
+      ],
+      "matches": [
+        "https://www.mexc.com/*",
+        "https://futures.mexc.com/*",
+        "https://www.mexc.co/*"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "description": "Gold (XAU_USDT) scalping assistant for MEXC Futures: sweeps, CVD flow, volume profile, ORB, Telegram signals. Analysis only.",
+  "host_permissions": [
+    "https://contract.mexc.com/*",
+    "https://futures.mexc.com/*",
+    "https://api.telegram.org/*"
+  ],
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "GoldScalp Pro - XAU_USDT Signals (MEXC)",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "version": "42.0.0"
+}
